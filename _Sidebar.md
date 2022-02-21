@@ -26,9 +26,9 @@
 * [Reporting Abuse](https://github.com/hicetnunc2000/hicetnunc/wiki/Reporting-Abuse)
 
 **Misc**
-* [NFT Creators' Code of Conduct](https://github.com/hicetnunc2000/hicetnunc/wiki/NFT-Creators-Code-of-Conduct)
+* [Code of Conduct/Terms of Service](https://github.com/hicetnunc2000/hicetnunc/wiki/NFT-Creators-Code-of-Conduct/)
 * [Tools Made By the Community](https://github.com/hicetnunc2000/hicetnunc/wiki/Tools-made-by-the-community)
 * [Essays & Blog posts](https://github.com/hicetnunc2000/hicetnunc/wiki/Essays-blogs)
 * [IPFS Pinning](https://github.com/hicetnunc2000/hicetnunc/wiki/IPFS-pinning)
-* [Roadmap & Manifesto](https://github.com/hicetnunc2000/hicetnunc/wiki/Roadmap-&-Manifesto)
+* [Roadmap & Manifesto](https://github.com/hicetnunc2000/hicetnunc/wiki/Manifesto)
 * [Community Forum](https://github.com/hicetnunc2000/hicetnunc/wiki/Community-Forum)
