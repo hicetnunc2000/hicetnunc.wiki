@@ -8,7 +8,7 @@ An account will be subject to restriction if:
 
 -       Wash Trading: market manipulation through the buying of own OBJKTs directly or indirectly through a network of addresses. This will result in an immediate and irrevocable restriction.
 
--       Explicit, sensitive, offensive or hate discourses: this will result in an immediate and irrevocable restriction.
+-       Explicit, sensitive, offensive or hate discourses which doesn't present artistic intents: this will result in an immediate and irrevocable restriction.
 
 -       Funding from confirmed restricted accounts for the above reasons: This will result in an immediate and irrevocable restriction.
 
