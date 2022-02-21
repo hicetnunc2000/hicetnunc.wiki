@@ -10,9 +10,9 @@ An account will be subject to restriction if:
 
 -       Explicit, sensitive or offensive: this will result in an immediate and irrevocable restriction.
 
--       Funding from confirmed restricted accounts for the above reasons: This will result in an immediate and irrevocable ban.
+-       Funding from confirmed restricted accounts for the above reasons: This will result in an immediate and irrevocable restriction.
 
--       Funding of confirmed banned accounts for the above reasons: This will result in an immediate and irrevocable ban.
+-       Funding of confirmed banned accounts for the above reasons: This will result in an immediate and irrevocable restriction.
 
 -       Minting identical OBJKTs on other platforms without making clear reference to prospective buyers, including cross-chain. This will result in restriction and may be upheld or reversed following review.
 
