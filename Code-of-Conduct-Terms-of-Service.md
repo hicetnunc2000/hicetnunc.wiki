@@ -8,7 +8,7 @@ An account will be subject to restriction if:
 
 -       Wash Trading: market manipulation through the buying of own OBJKTs directly or indirectly through a network of addresses. This will result in an immediate and irrevocable restriction.
 
--       Explicit, sensitive or offensive: this will result in an immediate and irrevocable restriction.
+-       Explicit, sensitive, offensive or hate discourses: this will result in an immediate and irrevocable restriction.
 
 -       Funding from confirmed restricted accounts for the above reasons: This will result in an immediate and irrevocable restriction.
 
@@ -18,14 +18,12 @@ An account will be subject to restriction if:
 
 Copyminting can also include OBJKTs that are based on another artist(s) work, with minimal filters or modifications applied, including where the original artist(s) have stated an objection directly to hicetnunc.xyz and/or publicly.
 
-Contesting those restrictions can also be made through Discord and E-mail. It’s important to notice that accidents/human errors are possible at this stage, and we apologize for such cases. We ask users to direct such issues exclusively through the channel.
+Contesting those restrictions can also be made through Discord and E-mail. It’s important to notice that accidents/human errors are possible and we apologize for such cases. We ask users to direct such issues exclusively through the channel.
 
 Due the fact that hicetnunc.xyz is a decentralized application, restricted OBJKTs are only superficially restricted meaning that they are still available through our APIs, and through on-chain data. Tools which allow accessing them without restriction nonetheless should be further developed to guarantee the liberty of users and for them to not be dependent exclusively on https://hicetnunc.xyz/.
 
-```---```
 [This is Not a Code of Conduct v1.0 by Quasimondo](https://hicetnunc.tez.page/#/objkt/6991)
 
-```---```
 _author: Leonard Schoelch_
 
 This code is intended as a framework of ethics for creators to foster a healthy long term relationship and trust with collectors.
