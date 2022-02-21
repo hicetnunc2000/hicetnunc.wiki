@@ -1,4 +1,4 @@
-21.01.2022 Due the ever-present abuse of the platform and its users by malicious actors, hicetnunc.xyz has been restricting a number of accounts, both reactively and proactively for any actions that infringes our terms of services (read community guidelines WG 5.2). Restricted addresses get their OBJKTs frozen, not being able to trade through our UI, being only able to burn them through our UI. To participate in the discussion such can be done through our Discord Server or through `hicetnunc2000@protonmail.com`.
+21.01.2022 Due the ever-present abuse of the platform and its users by malicious actors, hicetnunc.xyz has been restricting a number of accounts, both reactively and proactively for any actions that infringes our terms of services (read community guidelines WG 5.2). Restricted addresses get their OBJKTs frozen, not being able to trade through our UI, being only able to burn them through our UI. To participate in the discussion such can be done through our Discord Server or through `hicetnunc2000@protonmail.com`. Decentralised means of moderation/communication along peers is also being researched.
 
 An account will be subject to restriction if:
 
@@ -16,7 +16,7 @@ An account will be subject to restriction if:
 
 Copyminting can also include OBJKTs that are based on another artist(s) work, with minimal filters or modifications applied, including where the original artist(s) have stated an objection directly to hicetnunc.xyz and/or publicly.
 
-Reports can be made through our discord channel in the 💣report-copyminters  section or e-mailed to hicetnunc2000@protonmail.com. Contesting those restrictions can be made through the same channels. It’s important to notice that accidents/human errors are possible at this stage, and we apologize for such cases. We ask users to direct such issues exclusively through the channel.
+Contesting those restrictions can also be made through Discord and E-mail. It’s important to notice that accidents/human errors are possible at this stage, and we apologize for such cases. We ask users to direct such issues exclusively through the channel.
 
 Due the fact that hicetnunc.xyz is a decentralized application, restricted OBJKTs are only superficially restricted meaning that they are still available through our APIs, and through on-chain data. Tools which allow accessing them without restriction nonetheless should be further developed to guarantee the liberty of users and for them to not be dependent exclusively on https://hicetnunc.xyz/.
 
